@@ -21,7 +21,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!assets/|media/|favicon\\.svg|og-image\\.webp).*)",
+      "source": "/((?!_vercel/|assets/|media/|favicon\\.svg).*)",
       "destination": "/index.html"
     }
   ]

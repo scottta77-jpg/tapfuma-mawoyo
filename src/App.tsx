@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/react";
 import { SmoothScroll } from "./components/SmoothScroll";
 import { cssUrl, PEBBLE_TILE, TEXTURES } from "./components/PebbleTexture";
 import LoaderEmblemFill from "./components/LoaderEmblemFill";
@@ -549,6 +550,7 @@ export default function App() {
           creditHref={CORNERSTONE_URL}
         />
       </div>
+      <Analytics />
     </main>
   );
 }
